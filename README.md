@@ -216,4 +216,3 @@ Other limitations and assumptions should be documented in the notebook's own Des
 **Author:** Abhiudaya Pratap Singh  
 **GitHub repository:** https://github.com/Abhi2005-abhi/Travel-Reimbursement-Approval-Agent
 
-For the candidate assignment, submit the shareable GitHub repository link and ensure the required single notebook is present, accessible, and runs from top to bottom. The notebook—not this supplementary README—is the primary assessment deliverable.
